@@ -1,0 +1,29 @@
+{
+    "name": "sierra-university-reference-agent",
+    "version": "0.0.0",
+    "private": true,
+    "scripts": {
+        "upload": "sierra upload",
+        "build": "sierra build",
+        "watch": "sierra watch",
+        "check": "sierra check"
+    },
+    "dependencies": {
+        "@sierra/integrations-builtin": "https://packages.sierra.ai/integrations-builtin-0.20260214.7012804.tgz",
+        "@sierra/integrations-sdk": "https://packages.sierra.ai/integrations-sdk-0.20260214.7012804.tgz",
+        "@sierra/turndown": "https://packages.sierra.ai/turndown-0.20260214.7012804.tgz",
+        "node-html-parser": "^6.1.13",
+        "@sierra/agent": "https://packages.sierra.ai/agent-0.20260214.7012804.tgz"
+    },
+    "devDependencies": {
+        "@sierra/content-schema": "https://packages.sierra.ai/content-schema-0.20260214.7012804.tgz",
+        "@sierra/cli": "https://packages.sierra.ai/cli-0.20260214.7012804.tgz"
+    },
+    "sierra": {
+        "integrationPackages": [
+            "@sierra/integrations-builtin/integrations",
+            "./integrations"
+        ]
+    },
+    "packageManager": "pnpm@10.29.3+sha512.498e1fb4cca5aa06c1dcf2611e6fafc50972ffe7189998c409e90de74566444298ffe43e6cd2acdc775ba1aa7cc5e092a8b7054c811ba8c5770f84693d33d2dc"
+}
